@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexa Studio — High-Performance Websites for Ambitious Local Businesses</title>
+  <meta name="description" content="We build clean, fast, high-converting websites for restaurants, gyms, salons, and local services. No bloated page builders, no recurring platform fees.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Human-Crafted Design System CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@0.469.0"></script>
+</head>
+<body>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo" aria-label="Nexa Studio Home">
+        <div class="logo-mark">
+          <svg viewBox="0 0 64 64" fill="none">
+            <rect width="64" height="64" rx="14" fill="#161F33"/>
+            <path d="M18 46V18L32 34V18" stroke="#3B82F6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M32 46V30L46 46V18" stroke="#3B82F6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="46" cy="18" r="4" fill="#60A5FA" />
+          </svg>
+        </div>
+        <span>Nexa<span class="accent">Studio</span></span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="portfolio.html" class="nav-link">Our Work</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="pricing.html" class="nav-link">Pricing</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Header Action CTA -->
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm">
+          <span>Let's Talk</span>
+          <i data-lucide="arrow-right" style="width: 15px; height: 15px;"></i>
+        </a>
+        <button class="mobile-menu-btn" aria-label="Toggle navigation menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-nav-backdrop"></div>
+  <aside class="mobile-nav-drawer">
+    <div>
+      <div class="mobile-drawer-header">
+        <a href="index.html" class="brand-logo">
+          <span>Nexa<span class="accent">Studio</span></span>
+        </a>
+        <button class="mobile-drawer-close" aria-label="Close menu" style="background: none; border: none; color: #111827; cursor: pointer;">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div class="mobile-nav-links">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="portfolio.html" class="nav-link">Our Work</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="pricing.html" class="nav-link">Pricing</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+    </div>
+    <div>
+      <a href="contact.html" class="btn btn-primary btn-block" style="margin-bottom: 0.75rem;">Start Your Project</a>
+      <a href="https://wa.me/919763482809" class="btn btn-whatsapp btn-block" target="_blank">Chat on WhatsApp</a>
+    </div>
+  </aside>
+
+  <!-- ===================================================================
+       HERO SECTION (HUMAN-CENTERED & CONVERSATIONAL)
+       =================================================================== -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge-wrap">
+          <span class="badge-pill badge-emerald">
+            <span class="status-dot"></span>
+            Accepting New Client Projects for This Quarter
+          </span>
+        </div>
+        <h1 class="hero-title">
+          We Build Fast, High-Performing Websites For <br><span class="text-blue">Ambitious Local Businesses</span>
+        </h1>
+        <p class="hero-description">
+          Restaurants, salons, fitness studios, and home services. We create custom, mobile-first websites that establish credibility, load in under a second, and turn casual visitors into paying customers.
+        </p>
+        <div class="hero-cta-group">
+          <a href="contact.html" class="btn btn-primary btn-lg">
+            <span>Start Your Project</span>
+            <i data-lucide="arrow-right"></i>
+          </a>
+          <a href="portfolio.html" class="btn btn-secondary btn-lg">
+            <i data-lucide="layout-grid"></i>
+            <span>Explore Sample Designs</span>
+          </a>
+        </div>
+        <div class="hero-trust-bar">
+          <span><i data-lucide="check"></i> 100% Custom Code (No Slow WordPress Bloat)</span>
+          <span><i data-lucide="check"></i> Sub-Second Load Times</span>
+          <span><i data-lucide="check"></i> Direct WhatsApp Lead Buttons</span>
+          <span><i data-lucide="check"></i> Transparent Fixed Pricing</span>
+        </div>
+      </div>
+
+      <!-- TANGIBLE BROWSER WORK SHOWCASE -->
+      <div class="hero-mockup-wrapper">
+        <!-- Human Metric Pills -->
+        <div class="floating-metric metric-left">
+          <div class="metric-icon-box">
+            <i data-lucide="zap"></i>
+          </div>
+          <div class="metric-text">
+            <div class="metric-val">0.6s</div>
+            <div class="metric-lbl">Average Mobile Load Time</div>
+          </div>
+        </div>
+
+        <div class="floating-metric metric-right">
+          <div class="metric-icon-box" style="background: rgba(16, 185, 129, 0.12); color: #10B981;">
+            <i data-lucide="message-circle"></i>
+          </div>
+          <div class="metric-text">
+            <div class="metric-val">1-Tap</div>
+            <div class="metric-lbl">Direct WhatsApp Inquiries</div>
+          </div>
+        </div>
+
+        <!-- Real Desktop Browser Window Frame -->
+        <div class="browser-frame">
+          <div class="browser-header">
+            <div class="browser-dots">
+              <span class="browser-dot dot-red"></span>
+              <span class="browser-dot dot-yellow"></span>
+              <span class="browser-dot dot-green"></span>
+            </div>
+            <div class="browser-address-bar">
+              <i data-lucide="lock" style="width: 12px; height: 12px;" class="url-secure"></i>
+              <span class="url-secure">https://</span>
+              <span class="url-text">aurabistro.example.com</span>
+            </div>
+          </div>
+          <div class="browser-body">
+            <!-- Simulated Live High-Craft Restaurant Concept Preview Inside Frame -->
+            <div class="mockup-inner-hero">
+              <div class="mock-content">
+                <span class="mock-tag">Sample Concept • Restaurant & Cafe</span>
+                <h3>Artisanal Dining & Woodfired Kitchen in Indiranagar</h3>
+                <p>Curated seasonal menus, fermented sourdough delicacies, and handcrafted cocktails designed for intimate evenings.</p>
+                <div class="mock-buttons">
+                  <a href="concepts/restaurant.html" class="mock-btn mock-btn-primary">Reserve a Table Online</a>
+                  <a href="concepts/restaurant.html" class="mock-btn mock-btn-subtle">View Seasonal Menu &rarr;</a>
+                </div>
+              </div>
+              
+              <div class="mock-showcase-card">
+                <div class="mock-card-header">
+                  <span class="mock-card-title">Chef's Dinner Specials</span>
+                  <span class="mock-card-badge">Tables Open Tonight</span>
+                </div>
+                <div class="mock-card-item">
+                  <span class="item-name">Truffle Wild Mushroom Risotto</span>
+                  <span class="item-price">₹480</span>
+                </div>
+                <div class="mock-card-item">
+                  <span class="item-name">Woodfired Buffalo Burrata Sourdough</span>
+                  <span class="item-price">₹420</span>
+                </div>
+                <div class="mock-card-item">
+                  <span class="item-name">Smoked Orange Old Fashioned</span>
+                  <span class="item-price">₹460</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       PILLARS / HUMAN CAPABILITIES
+       =================================================================== -->
+  <section class="capabilities-strip">
+    <div class="container">
+      <div class="capabilities-grid">
+        <div class="capability-card">
+          <div class="capability-icon">
+            <i data-lucide="code"></i>
+          </div>
+          <div class="capability-info">
+            <h4>Bespoke, Clean Code</h4>
+            <p>Handcrafted HTML5 and CSS3. No messy builders or endless plugin updates breaking your site.</p>
+          </div>
+        </div>
+
+        <div class="capability-card">
+          <div class="capability-icon">
+            <i data-lucide="zap"></i>
+          </div>
+          <div class="capability-info">
+            <h4>Instant Loading</h4>
+            <p>Pages load in under 1 second so mobile visitors don't bounce back to your competitors on Google.</p>
+          </div>
+        </div>
+
+        <div class="capability-card">
+          <div class="capability-icon">
+            <i data-lucide="smartphone"></i>
+          </div>
+          <div class="capability-info">
+            <h4>Built for Mobile Browsers</h4>
+            <p>Many of your customers browse on smartphones. We build for thumbs, quick calls, and map directions.</p>
+          </div>
+        </div>
+
+        <div class="capability-card">
+          <div class="capability-icon">
+            <i data-lucide="message-square"></i>
+          </div>
+          <div class="capability-info">
+            <h4>Direct Lead Channels</h4>
+            <p>Pre-filled WhatsApp click-to-chat links and frictionless contact forms that drive real inquiries.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       SERVICES OVERVIEW (NO ROBOTIC JARGON)
+       =================================================================== -->
+  <section class="section" id="services-overview">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge-pill">What We Do</span>
+        <h2 class="section-title">Everything Your Business Needs To <span class="text-blue">Stand Out Online</span></h2>
+        <p class="section-subtitle">
+          We handle everything from initial design and copywriting guidance to domain setup and launch. Here is how we help you win clients.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <i data-lucide="layout"></i>
+          </div>
+          <h3 class="service-title">Business Website Development</h3>
+          <p class="service-desc">
+            A complete, custom-designed digital storefront that showcases your services, answers customer questions, and proves your credibility before they ever call you.
+          </p>
+          <div class="service-features-list">
+            <div class="service-feature-item"><i data-lucide="check"></i> Custom layout tailored to your specific industry</div>
+            <div class="service-feature-item"><i data-lucide="check"></i> Modern typography and clear visual hierarchy</div>
+            <div class="service-feature-item"><i data-lucide="check"></i> Zero monthly software fees or platform lock-in</div>
+          </div>
+          <a href="services.html#service-business-dev" class="service-card-action">
+            <span>Learn more about business sites</span>
+            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
+          </a>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <i data-lucide="target"></i>
+          </div>
+          <h3 class="service-title">High-Converting Landing Pages</h3>
+          <p class="service-desc">
+            A single-page powerhouse built around one goal: getting clients to book a trial pass, claim an offer, or schedule an in-person appointment.
+          </p>
+          <div class="service-features-list">
+            <div class="service-feature-item"><i data-lucide="check"></i> Clear, persuasive headline and offer framing</div>
+            <div class="service-feature-item"><i data-lucide="check"></i> Transparent rate cards and benefit lists</div>
+            <div class="service-feature-item"><i data-lucide="check"></i> Frictionless one-tap inquiry forms</div>
+          </div>
+          <a href="services.html#service-landing-page" class="service-card-action">
+            <span>Explore landing page design</span>
+            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
+          </a>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <i data-lucide="smartphone"></i>
+          </div>
+          <h3 class="service-title">Mobile Optimization & Speed</h3>
+          <p class="service-desc">
+            No broken side-scrolling or microscopic fonts. We engineer responsive layouts that look and feel like native mobile apps on iPhones and Androids.
+          </p>
+          <div class="service-features-list">
+            <div class="service-feature-item"><i data-lucide="check"></i> Touch-friendly navigation and tap targets</div>
+            <div class="service-feature-item"><i data-lucide="check"></i> Compressed next-gen images that load instantly</div>
+            <div class="service-feature-item"><i data-lucide="check"></i> Sub-second performance on 4G networks</div>
+          </div>
+          <a href="services.html#service-mobile" class="service-card-action">
+            <span>View mobile standards</span>
+            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
+          </a>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <i data-lucide="message-circle"></i>
+          </div>
+          <h3 class="service-title">WhatsApp & Inquiry Integration</h3>
+          <p class="service-desc">
+            Make it effortless for customers to reach you. With a single tap, visitors open a pre-filled WhatsApp chat with their requested service ready to send.
+          </p>
+          <div class="service-features-list">
+            <div class="service-feature-item"><i data-lucide="check"></i> Pre-filled message templates that save time</div>
+            <div class="service-feature-item"><i data-lucide="check"></i> Clean email notification routing</div>
+            <div class="service-feature-item"><i data-lucide="check"></i> Prominent click-to-dial phone links</div>
+          </div>
+          <a href="services.html#service-whatsapp" class="service-card-action">
+            <span>See WhatsApp integration</span>
+            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
+          </a>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <i data-lucide="refresh-cw"></i>
+          </div>
+          <h3 class="service-title">Website Redesign & Modernization</h3>
+          <p class="service-desc">
+            Has your website been neglected since 2017? We rebuild it from scratch with modern styling, crisp typography, and mobile responsiveness.
+          </p>
+          <div class="service-features-list">
+            <div class="service-feature-item"><i data-lucide="check"></i> Preserve your existing domain and text</div>
+            <div class="service-feature-item"><i data-lucide="check"></i> Massive boost in visual appeal and speed</div>
+            <div class="service-feature-item"><i data-lucide="check"></i> Modern design that makes you proud to share</div>
+          </div>
+          <a href="services.html#service-redesign" class="service-card-action">
+            <span>Learn about redesigns</span>
+            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
+          </a>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <i data-lucide="globe"></i>
+          </div>
+          <h3 class="service-title">Domain, SSL & Cloud Hosting</h3>
+          <p class="service-desc">
+            We handle all the technical friction: connecting your custom domain, setting up free SSL certificates (HTTPS padlock), and launching on global edge servers.
+          </p>
+          <div class="service-features-list">
+            <div class="service-feature-item"><i data-lucide="check"></i> Free lifetime SSL encryption certificate</div>
+            <div class="service-feature-item"><i data-lucide="check"></i> Zero server maintenance or downtime stress</div>
+            <div class="service-feature-item"><i data-lucide="check"></i> Cloudflare / Netlify static cloud hosting</div>
+          </div>
+          <a href="services.html#service-deployment" class="service-card-action">
+            <span>Explore hosting setup</span>
+            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
+          </a>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 3rem;">
+        <a href="services.html" class="btn btn-secondary">
+          <span>View All 10 Services & Deliverables</span>
+          <i data-lucide="arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       FEATURED PORTFOLIO / WORK SHOWCASE
+       =================================================================== -->
+  <section class="section" id="featured-work" style="background: #F3F4F6;">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge-pill badge-emerald">Real-World Sample Designs</span>
+        <h2 class="section-title">Designed Specifically For <span class="text-blue">Local Businesses</span></h2>
+        <p class="section-subtitle">
+          Click below to test live, working sample websites designed for restaurants, fitness studios, home cleaning services, and barbershops.
+        </p>
+      </div>
+
+      <div class="portfolio-grid">
+        <!-- 1. Restaurant -->
+        <div class="project-card">
+          <div class="project-preview-wrap">
+            <span class="project-badge-float">Interactive Concept</span>
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Aura Bistro Restaurant Concept">
+          </div>
+          <div class="project-info-wrap">
+            <div class="project-category-row">
+              <span class="project-category">Food & Dining</span>
+              <span style="font-size: 0.75rem; color: var(--accent-emerald); font-weight: 600;">● View Sample</span>
+            </div>
+            <h3 class="project-name">Aura Bistro & Bar</h3>
+            <p class="project-desc">
+              Atmospheric dining website with interactive digital menus, chef specials, table reservation modal, and WhatsApp booking.
+            </p>
+            <div class="project-features-pills">
+              <span class="feature-pill">Visual Menu Grid</span>
+              <span class="feature-pill">Table Booking</span>
+              <span class="feature-pill">Google Maps Pin</span>
+            </div>
+            <div class="project-card-footer">
+              <a href="concepts/restaurant.html" class="btn btn-primary btn-sm">
+                <span>Test Live Concept</span>
+                <i data-lucide="external-link" style="width: 14px; height: 14px;"></i>
+              </a>
+              <span style="font-size: 0.78rem; color: var(--text-muted);">Restaurant Sample</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Gym -->
+        <div class="project-card">
+          <div class="project-preview-wrap">
+            <span class="project-badge-float">Interactive Concept</span>
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80" alt="Apex Peak Fitness Gym Concept">
+          </div>
+          <div class="project-info-wrap">
+            <div class="project-category-row">
+              <span class="project-category">Gym & Fitness</span>
+              <span style="font-size: 0.75rem; color: var(--accent-emerald); font-weight: 600;">● View Sample</span>
+            </div>
+            <h3 class="project-name">Apex Peak Fitness Studio</h3>
+            <p class="project-desc">
+              High-contrast athletic studio website with transparent membership tiers, weekly class timetable, and 1-day free pass claim form.
+            </p>
+            <div class="project-features-pills">
+              <span class="feature-pill">Membership Tiers</span>
+              <span class="feature-pill">Free Pass Claim</span>
+              <span class="feature-pill">Class Schedule</span>
+            </div>
+            <div class="project-card-footer">
+              <a href="concepts/gym.html" class="btn btn-primary btn-sm">
+                <span>Test Live Concept</span>
+                <i data-lucide="external-link" style="width: 14px; height: 14px;"></i>
+              </a>
+              <span style="font-size: 0.78rem; color: var(--text-muted);">Gym Sample</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Cleaning -->
+        <div class="project-card">
+          <div class="project-preview-wrap">
+            <span class="project-badge-float">Interactive Concept</span>
+            <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80" alt="PureNest Cleaning Services Concept">
+          </div>
+          <div class="project-info-wrap">
+            <div class="project-category-row">
+              <span class="project-category">Home & Property Services</span>
+              <span style="font-size: 0.75rem; color: var(--accent-emerald); font-weight: 600;">● View Sample</span>
+            </div>
+            <h3 class="project-name">PureNest Cleaning Services</h3>
+            <p class="project-desc">
+              Trust-focused home care website with flat-rate apartment pricing, room checklists, vetted staff badges, and direct WhatsApp booking.
+            </p>
+            <div class="project-features-pills">
+              <span class="feature-pill">Room Checklist</span>
+              <span class="feature-pill">Flat-Rate Rates</span>
+              <span class="feature-pill">Trust Badges</span>
+            </div>
+            <div class="project-card-footer">
+              <a href="concepts/cleaning.html" class="btn btn-primary btn-sm">
+                <span>Test Live Concept</span>
+                <i data-lucide="external-link" style="width: 14px; height: 14px;"></i>
+              </a>
+              <span style="font-size: 0.78rem; color: var(--text-muted);">Cleaning Sample</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Salon -->
+        <div class="project-card">
+          <div class="project-preview-wrap">
+            <span class="project-badge-float">Interactive Concept</span>
+            <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=800&q=80" alt="Luxe Cut Salon & Groom Concept">
+          </div>
+          <div class="project-info-wrap">
+            <div class="project-category-row">
+              <span class="project-category">Salon & Grooming</span>
+              <span style="font-size: 0.75rem; color: var(--accent-emerald); font-weight: 600;">● View Sample</span>
+            </div>
+            <h3 class="project-name">Luxe Cut & Groom Studio</h3>
+            <p class="project-desc">
+              Boutique barbershop & salon website featuring transparent service rate cards, stylist profiles, and direct chair reservations.
+            </p>
+            <div class="project-features-pills">
+              <span class="feature-pill">Service Rate Card</span>
+              <span class="feature-pill">Stylist Roster</span>
+              <span class="feature-pill">Direct Booking</span>
+            </div>
+            <div class="project-card-footer">
+              <a href="concepts/salon.html" class="btn btn-primary btn-sm">
+                <span>Test Live Concept</span>
+                <i data-lucide="external-link" style="width: 14px; height: 14px;"></i>
+              </a>
+              <span style="font-size: 0.78rem; color: var(--text-muted);">Salon Sample</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 3rem;">
+        <a href="portfolio.html" class="btn btn-secondary">
+          <span>View All Concept Details & Case Studies</span>
+          <i data-lucide="arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       SIMPLE 3-STEP PROCESS
+       =================================================================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge-pill">How It Works</span>
+        <h2 class="section-title">From First Conversation To Launch <br><span class="text-blue">In 3 Simple Steps</span></h2>
+        <p class="section-subtitle">
+          We keep the process transparent, collaborative, and fast so you can stay focused on running your business.
+        </p>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-card">
+          <div class="process-step-num">Step 01</div>
+          <h3 class="process-title">Discover & Plan</h3>
+          <p class="process-desc">
+            We jump on a quick 15-minute call or WhatsApp chat to discuss your business, target audience, and must-have pages. We agree on fixed scope and pricing before writing any code.
+          </p>
+        </div>
+
+        <div class="process-card">
+          <div class="process-step-num">Step 02</div>
+          <h3 class="process-title">Design & Build</h3>
+          <p class="process-desc">
+            We craft your custom website with clean code, mobile-friendly layouts, and your provided text/photos. You review a working live link and share feedback during revision rounds.
+          </p>
+        </div>
+
+        <div class="process-card">
+          <div class="process-step-num">Step 03</div>
+          <h3 class="process-title">Launch & Handover</h3>
+          <p class="process-desc">
+            We connect your custom domain name, activate your free SSL padlock, test your WhatsApp and inquiry buttons, and hand over 100% of the code to you.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       COMPARISON SECTION: WHY REAL BUSINESSES NEED A PROFESSIONAL WEBSITE
+       =================================================================== -->
+  <section class="section section-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge-pill badge-light">The Honest Reality</span>
+        <h2 class="section-title" style="color: var(--text-dark);">Why DIY Platforms & Outdated Sites <span style="color: #2563EB;">Cost You Money</span></h2>
+        <p class="section-subtitle" style="color: var(--text-dark-secondary);">
+          Most small business owners either rely solely on an Instagram page or are stuck paying monthly fees for a slow, broken WordPress template.
+        </p>
+      </div>
+
+      <div class="comparison-wrapper">
+        <!-- Negative Card -->
+        <div class="comparison-card card-negative">
+          <h3>
+            <i data-lucide="x-circle" style="color: #EF4444;"></i>
+            Outdated Sites & Bloated Builders
+          </h3>
+          <p style="color: #64748B;">What happens with typical slow templates and DIY builders:</p>
+          <div class="comparison-list">
+            <div class="comparison-item">
+              <i data-lucide="x" style="color: #EF4444;"></i>
+              <span><strong>Slow page load:</strong> Takes 6 to 10 seconds to load on phone 4G. Impatient visitors leave and click your competitors.</span>
+            </div>
+            <div class="comparison-item">
+              <i data-lucide="x" style="color: #EF4444;"></i>
+              <span><strong>Monthly platform trap:</strong> Paying ₹1,500–₹3,000 every single month just to keep a simple 3-page site hosted.</span>
+            </div>
+            <div class="comparison-item">
+              <i data-lucide="x" style="color: #EF4444;"></i>
+              <span><strong>Plugin crashes:</strong> Constant update warnings, broken layout elements, and security vulnerabilities.</span>
+            </div>
+            <div class="comparison-item">
+              <i data-lucide="x" style="color: #EF4444;"></i>
+              <span><strong>Hidden contact buttons:</strong> Visitors can't easily find a phone number or WhatsApp button to book right away.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Positive Card -->
+        <div class="comparison-card card-positive">
+          <h3 style="color: #1E40AF;">
+            <i data-lucide="check-circle-2" style="color: #10B981;"></i>
+            The Nexa Studio Approach
+          </h3>
+          <p style="color: #475569;">Clean, fast, high-performance static websites built for humans:</p>
+          <div class="comparison-list">
+            <div class="comparison-item" style="color: #1E293B;">
+              <i data-lucide="check" style="color: #10B981;"></i>
+              <span><strong>Sub-second loading:</strong> Pure HTML5 and CSS3 that opens instantaneously on any mobile device.</span>
+            </div>
+            <div class="comparison-item" style="color: #1E293B;">
+              <i data-lucide="check" style="color: #10B981;"></i>
+              <span><strong>Zero monthly platform fees:</strong> Deployed on fast global edge networks with generous free hosting tiers.</span>
+            </div>
+            <div class="comparison-item" style="color: #1E293B;">
+              <i data-lucide="check" style="color: #10B981;"></i>
+              <span><strong>100% Code Ownership:</strong> You own every file. No proprietary software holding your business website hostage.</span>
+            </div>
+            <div class="comparison-item" style="color: #1E293B;">
+              <i data-lucide="check" style="color: #10B981;"></i>
+              <span><strong>Direct WhatsApp conversions:</strong> Pre-filled chat links that make customer inquiries effortless and natural.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       FINAL CALL TO ACTION
+       =================================================================== -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner">
+        <div class="cta-banner-content">
+          <span class="badge-pill badge-emerald" style="margin-bottom: 1rem;">Simple, Predictable Investment</span>
+          <h2 class="cta-title">Ready To Upgrade Your Business's Online Presence?</h2>
+          <p class="cta-desc">
+            Let's build a clean, fast website that makes your business look established and ready for paying clients. Complete packages starting at ₹3,999.
+          </p>
+          <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+            <a href="contact.html" class="btn btn-primary btn-lg">
+              <span>Start Your Project</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+            <a href="pricing.html" class="btn btn-secondary btn-lg">
+              <span>View Transparent Pricing</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       FOOTER
+       =================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand column -->
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <div class="logo-mark">
+              <svg viewBox="0 0 64 64" fill="none">
+                <rect width="64" height="64" rx="14" fill="#161F33"/>
+                <path d="M18 46V18L32 34V18" stroke="#3B82F6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M32 46V30L46 46V18" stroke="#3B82F6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="46" cy="18" r="4" fill="#60A5FA" />
+              </svg>
+            </div>
+            <span>Nexa<span class="accent">Studio</span></span>
+          </a>
+          <p>
+            Crafting fast, beautiful websites for small businesses, restaurants, fitness studios, salons, and home services.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://wa.me/919763482809" class="footer-social-link" aria-label="WhatsApp"><i data-lucide="message-circle" style="width: 16px; height: 16px;"></i></a>
+          </div>
+        </div>
+
+        <!-- Links column -->
+        <div class="footer-col">
+          <h5>Quick Navigation</h5>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services & Deliverables</a>
+            <a href="portfolio.html">Concept Portfolio</a>
+            <a href="about.html">About Nexa Studio</a>
+            <a href="pricing.html">Pricing Packages</a>
+            <a href="contact.html">Start a Project</a>
+          </div>
+        </div>
+
+        <!-- Concepts column -->
+        <div class="footer-col">
+          <h5>Sample Designs</h5>
+          <div class="footer-links">
+            <a href="concepts/restaurant.html">Aura Bistro (Restaurant)</a>
+            <a href="concepts/gym.html">Apex Peak (Fitness Gym)</a>
+            <a href="concepts/cleaning.html">PureNest (Cleaning Service)</a>
+            <a href="concepts/salon.html">Luxe Cut (Salon & Groom)</a>
+          </div>
+        </div>
+
+        <!-- Contact details column -->
+        <div class="footer-col">
+          <h5>Direct Contact</h5>
+          <div class="footer-links">
+            <span style="font-size: 0.85rem; color: var(--text-secondary); display: flex; align-items: center; gap: 0.5rem;">
+              <i data-lucide="mail" style="width: 15px; height: 15px; color: #60A5FA;"></i> premdaware112006@gmail.com
+            </span>
+            <span style="font-size: 0.85rem; color: var(--text-secondary); display: flex; align-items: center; gap: 0.5rem;">
+              <i data-lucide="phone" style="width: 15px; height: 15px; color: var(--accent-emerald);"></i> +91 97634 82809
+            </span>
+            <span style="font-size: 0.85rem; color: var(--text-secondary); display: flex; align-items: center; gap: 0.5rem;">
+              <i data-lucide="clock" style="width: 15px; height: 15px; color: #F59E0B;"></i> Mon – Sat: 9:00 AM – 7:00 PM
+            </span>
+            <a href="contact.html" class="btn btn-secondary btn-sm" style="margin-top: 0.5rem;">
+              <span>Send An Inquiry</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Nexa Studio. Built with clean HTML5, CSS3 & JavaScript.</div>
+        <div>Ready for static deployment on Cloudflare Pages or Netlify.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Quick WhatsApp Button -->
+  <a href="https://wa.me/919763482809?text=Hi%20Nexa%20Studio!%20I'm%20interested%20in%20a%20website%20for%20my%20business." class="floating-whatsapp" target="_blank" rel="noopener noreferrer">
+    <i data-lucide="message-circle" style="width: 18px; height: 18px;"></i>
+    <span>WhatsApp Us</span>
+  </a>
+
+  <!-- Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

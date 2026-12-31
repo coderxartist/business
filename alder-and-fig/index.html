@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alder &amp; Fig — Roastery, Bakery &amp; All-Day Kitchen</title>
+  <meta
+    name="description"
+    content="Specialty single-origin coffee roastery, wood-fired sourdough bakery, and seasonal all-day kitchen in the heart of Hawthorne, Portland."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B1612'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='30' fill='%23F6F1E9'%3EA%26F%3C/text%3E%3C/svg%3E"
+  />
+</head>
+<body>
+  <!-- Grain texture overlay for editorial tactile finish -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Demo banner (subtle, dismissible) -->
+  <div class="demo-bar" id="demoBar" role="region" aria-label="Demo announcement">
+    <span>
+      <strong>Morning Pickup Special:</strong> Use code <code>MORNING10</code> for 10% off your online order &nbsp;·&nbsp; Interactive concept demo
+    </span>
+    <button class="demo-bar__close" id="closeDemoBar" aria-label="Dismiss announcement">×</button>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" aria-label="Alder & Fig Home">
+        <span class="brand-mark__word">Alder <span class="amp">&amp;</span> Fig</span>
+        <span class="brand-mark__sub">Roastery · Bakery · Kitchen</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#story" class="nav-link">Story</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#rituals" class="nav-link">Rituals</a>
+        <a href="#gallery" class="nav-link">Atmosphere</a>
+        <a href="#events" class="nav-link">Gather</a>
+        <a href="#visit" class="nav-link">Visit</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-trigger" id="openCartBtn" type="button" aria-label="Open order bag">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+            <path d="M3 6h18" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span class="cart-trigger__label">Bag</span>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+
+        <button class="btn btn--primary btn--sm" id="headerReserveBtn" type="button">Reserve a Table</button>
+
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Navigation -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-drawer__nav">
+      <a href="#story" class="mobile-link">Story</a>
+      <a href="#menu" class="mobile-link">Menu</a>
+      <a href="#rituals" class="mobile-link">House Rituals</a>
+      <a href="#gallery" class="mobile-link">Atmosphere</a>
+      <a href="#events" class="mobile-link">Gatherings</a>
+      <a href="#reserve" class="mobile-link">Reserve a Table</a>
+      <a href="#visit" class="mobile-link">Visit &amp; Hours</a>
+    </nav>
+    <div class="mobile-drawer__meta">
+      <p>418 Hawthorne Ave, Portland, OR</p>
+      <p>Daily · 7:00 AM – 10:00 PM</p>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Welcome to Alder & Fig">
+      <div class="hero__media">
+        <img
+          src="assets/images/hero-cafe.jpg"
+          alt="Sunlit interior of Alder & Fig cafe with walnut tables, travertine espresso counter, and warm morning light"
+          class="hero__img"
+          id="heroImg"
+        />
+        <div class="hero__scrim"></div>
+      </div>
+
+      <div class="container hero__content">
+        <div class="status-pill" id="liveStatusPill">
+          <span class="status-dot" id="liveStatusDot"></span>
+          <span id="liveStatusText">Open daily · 7:00 AM – 10:00 PM</span>
+        </div>
+
+        <h1 class="hero__title">
+          Morning espresso,<br />
+          <em>slow-fermented</em> bread,<br />
+          fire-kissed plates.
+        </h1>
+
+        <p class="hero__subtitle">
+          A neighborhood roastery, wood-fired bakery, and seasonal dining room crafted around
+          quiet mornings, long lunches, and candlelit glasses of natural wine.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#reserve" class="btn btn--light">Reserve a Table</a>
+          <a href="#menu" class="btn btn--ghost-light">
+            Explore the Menu
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__footer">
+        <div class="container hero__strip">
+          <div class="hero__meta-item">
+            <span class="meta-label">Location</span>
+            <span class="meta-value">418 Hawthorne Ave, Portland</span>
+          </div>
+          <div class="hero__meta-item">
+            <span class="meta-label">Hours</span>
+            <span class="meta-value">Mon–Sun · 7:00 AM – 10:00 PM</span>
+          </div>
+          <div class="hero__meta-item">
+            <span class="meta-label">Guest Rating</span>
+            <span class="meta-value">★ 4.9 · 640+ reviews</span>
+          </div>
+          <a href="#story" class="hero__scroll-cue" aria-label="Scroll to story">
+            <span>Scroll</span>
+            <span class="scroll-line"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Marquee Ticker -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Single-Origin Roasts</span><span class="dot">✦</span>
+        <span>48-Hour Wood-Fired Sourdough</span><span class="dot">✦</span>
+        <span>Natural Cellar Wines</span><span class="dot">✦</span>
+        <span>Willamette Valley Harvest</span><span class="dot">✦</span>
+        <span>Weekend Aperitivo &amp; Vinyl</span><span class="dot">✦</span>
+        <span>Single-Origin Roasts</span><span class="dot">✦</span>
+        <span>48-Hour Wood-Fired Sourdough</span><span class="dot">✦</span>
+        <span>Natural Cellar Wines</span><span class="dot">✦</span>
+        <span>Willamette Valley Harvest</span><span class="dot">✦</span>
+        <span>Weekend Aperitivo &amp; Vinyl</span><span class="dot">✦</span>
+      </div>
+    </div>
+
+    <!-- 01: Editorial Story & Craft -->
+    <section class="section story" id="story">
+      <div class="container story__grid">
+        <div class="story__copy reveal">
+          <p class="eyebrow"><span class="eyebrow__num">01</span> Our Craft</p>
+          <h2 class="section-title">
+            Unhurried food for <em>every hour</em> of the day.
+          </h2>
+          <p class="lead-copy">
+            Born from a simple conviction—that a neighborhood cafe deserves the same ingredient
+            obsession as a fine dining room—Alder &amp; Fig shifts gracefully with the light.
+          </p>
+          <p class="body-copy">
+            At dawn, our Probat roaster hums while bakers pull blistered country loaves from a
+            brick deck oven. By midday, sunlight fills the courtyard over seasonal tartines and
+            handmade pasta. After dusk, the espresso bar dims into an intimate wine counter.
+          </p>
+
+          <div class="story__metrics">
+            <div class="metric">
+              <span class="metric__value">48h</span>
+              <span class="metric__label">Cold sourdough fermentation</span>
+            </div>
+            <div class="metric">
+              <span class="metric__value">12+</span>
+              <span class="metric__label">Local Willamette farm partners</span>
+            </div>
+            <div class="metric">
+              <span class="metric__value">6</span>
+              <span class="metric__label">Small-batch house roasts</span>
+            </div>
+          </div>
+
+          <div class="story__signature">
+            <div>
+              <p class="sig-name">Clara Bennett &amp; Tomas Herrera</p>
+              <p class="sig-role">Co-Founders · Head Roaster &amp; Executive Chef</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="story__visuals reveal">
+          <figure class="story-photo story-photo--primary">
+            <img src="assets/images/pour-latte.jpg" alt="Ceramic oat latte with rosetta art beside a flaky croissant on a walnut table" loading="lazy" />
+            <figcaption>Morning oat flat white &amp; cultured butter croissant</figcaption>
+          </figure>
+          <figure class="story-photo story-photo--secondary">
+            <img src="assets/images/bakery-spread.jpg" alt="Blistered country sourdough boules, cardamom knots, and flaky croissants on a pale stone counter" loading="lazy" />
+            <figcaption>Daily wood-fired sourdough &amp; cardamom knots</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02: Interactive Menu -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__num">02</span> Seasonal Menu</p>
+            <h2 class="section-title">From first pour to <em>last glass.</em></h2>
+          </div>
+          <p class="section-head__aside">
+            Everything is crafted fresh daily. Add items directly to your pickup bag for skip-the-line
+            ordering at the travertine counter.
+          </p>
+        </div>
+
+        <!-- Menu Controls -->
+        <div class="menu-controls reveal">
+          <div class="menu-tabs" id="menuTabs" role="tablist" aria-label="Menu categories">
+            <span class="menu-tabs__indicator" id="tabIndicator" aria-hidden="true"></span>
+            <!-- Populated by JS -->
+          </div>
+
+          <div class="menu-subcontrols">
+            <div class="diet-filters" id="dietFilters" role="group" aria-label="Filter by dietary preference">
+              <button class="filter-chip is-active" data-diet="all" type="button">All</button>
+              <button class="filter-chip" data-diet="Chef's Pick" type="button">Chef’s Pick</button>
+              <button class="filter-chip" data-diet="V" type="button">Vegetarian</button>
+              <button class="filter-chip" data-diet="VG" type="button">Vegan</button>
+              <button class="filter-chip" data-diet="GF" type="button">Gluten-Free</button>
+            </div>
+
+            <div class="menu-search">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" />
+              </svg>
+              <input
+                type="search"
+                id="menuSearchInput"
+                placeholder="Search dishes, beans, wines…"
+                aria-label="Search menu items"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Active Menu Grid -->
+        <div class="menu-grid" id="menuGrid" aria-live="polite">
+          <!-- Populated dynamically by JS -->
+        </div>
+
+        <div class="menu-empty" id="menuEmpty" hidden>
+          <p>No dishes match that filter. Try clearing your search or selecting “All”.</p>
+          <button class="btn btn--outline btn--sm" id="resetMenuFilters" type="button">Reset Filters</button>
+        </div>
+
+        <div class="menu-footnote reveal">
+          <div class="legend">
+            <span><i class="badge badge--pick">Pick</i> Chef’s Pick</span>
+            <span><i class="badge badge--v">V</i> Vegetarian</span>
+            <span><i class="badge badge--vg">VG</i> Vegan</span>
+            <span><i class="badge badge--gf">GF</i> Gluten-Free</span>
+          </div>
+          <p class="tax-note">All prices in USD · Oat, almond, and macadamia milks available (+$0.75).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03: House Rituals (Dark Editorial Showcase) -->
+    <section class="section rituals" id="rituals">
+      <div class="container">
+        <div class="section-head section-head--dark reveal">
+          <div>
+            <p class="eyebrow eyebrow--light"><span class="eyebrow__num">03</span> House Rituals</p>
+            <h2 class="section-title section-title--light">
+              Three moments that <em>define</em> the room.
+            </h2>
+          </div>
+          <p class="section-head__aside section-head__aside--light">
+            Our dining calendar moves with the clock—from quiet tasting flights to candlelit vinyl sets.
+          </p>
+        </div>
+
+        <div class="rituals__layout reveal">
+          <div class="rituals__list" role="tablist" aria-label="House rituals">
+            <button class="ritual-item is-active" type="button" data-ritual="morning" role="tab" aria-selected="true">
+              <span class="ritual-item__time">07:00 — 11:00</span>
+              <h3 class="ritual-item__title">The Roaster’s Morning Flight</h3>
+              <p class="ritual-item__desc">
+                One single-origin espresso, a silky cortado, and a chilled cascading filter—served with
+                a warm cardamom knot and tasting notes from the roastery.
+              </p>
+              <span class="ritual-item__price">$18 per tasting</span>
+            </button>
+
+            <button class="ritual-item" type="button" data-ritual="bake" role="tab" aria-selected="false">
+              <span class="ritual-item__time">11:30 — 16:00</span>
+              <h3 class="ritual-item__title">Wood-Fired Tartine &amp; Pasta Hour</h3>
+              <p class="ritual-item__desc">
+                Thick-cut heritage wheat loaves blistered over alder wood, paired with hand-cut
+                pappardelle and crisp skin-contact wines by the carafe.
+              </p>
+              <span class="ritual-item__price">Lunch service daily</span>
+            </button>
+
+            <button class="ritual-item" type="button" data-ritual="evening" role="tab" aria-selected="false">
+              <span class="ritual-item__time">17:30 — 22:00</span>
+              <h3 class="ritual-item__title">Candlelight Aperitivo &amp; Vinyl</h3>
+              <p class="ritual-item__desc">
+                As daylight fades, records spin softly on walnut shelves. Share hearth-roasted
+                mushrooms, warm sourdough, and small-grower amber wines.
+              </p>
+              <span class="ritual-item__price">Thu – Sun evenings</span>
+            </button>
+          </div>
+
+          <div class="rituals__stage">
+            <div class="ritual-frame">
+              <img
+                src="assets/images/espresso-pull.jpg"
+                alt="Rich espresso extracting into a cream stoneware cup"
+                id="ritualImage"
+              />
+              <div class="ritual-frame__caption">
+                <span class="caption-tag" id="ritualCaptionTag">Served at the Espresso Bar</span>
+                <p id="ritualCaptionText">Currently pouring: Ethiopia Yirgacheffe &amp; Colombia Huila.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04: Atmosphere Gallery -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__num">04</span> Atmosphere</p>
+            <h2 class="section-title">Warm plaster, walnut, and <em>morning light.</em></h2>
+          </div>
+          <p class="section-head__aside">
+            Click any frame to view full-resolution editorial photography from our cafe, bakery, and courtyard.
+          </p>
+        </div>
+
+        <div class="gallery-grid reveal" id="galleryGrid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 05: Gatherings & Events -->
+    <section class="section events" id="events">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__num">05</span> Gatherings</p>
+            <h2 class="section-title">Pull up a chair at the <em>long table.</em></h2>
+          </div>
+          <p class="section-head__aside">
+            Intimate workshops, winemaker dinners, and Sunday vinyl sessions hosted throughout the month.
+          </p>
+        </div>
+
+        <div class="events-grid reveal" id="eventsGrid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 06: Interactive Table Reservations -->
+    <section class="section reserve-section" id="reserve">
+      <div class="container reserve-layout">
+        <div class="reserve-info reveal">
+          <p class="eyebrow"><span class="eyebrow__num">06</span> Reservations</p>
+          <h2 class="section-title">Save your <em>favorite</em> corner.</h2>
+          <p class="body-copy">
+            We hold half our room for walk-ins every day, and gladly reserve the remaining tables for
+            breakfast, lunch, and candlelit dinner. For parties of 9 or more, ask about our semi-private
+            courtyard table.
+          </p>
+
+          <div class="reserve-highlights">
+            <div class="r-highlight">
+              <strong>Walk-Ins Welcome</strong>
+              <span>Our espresso bar and patio seats are always reserved for spontaneous drop-ins.</span>
+            </div>
+            <div class="r-highlight">
+              <strong>Flexible Cancellation</strong>
+              <span>Cancel or adjust your booking anytime directly inside your browser—no fee.</span>
+            </div>
+          </div>
+
+          <!-- Saved Reservation Preview (shown when user has active bookings) -->
+          <div class="saved-bookings" id="savedBookings" hidden>
+            <div class="saved-bookings__head">
+              <h3>Your Upcoming Reservations</h3>
+            </div>
+            <div id="savedBookingsList"></div>
+          </div>
+        </div>
+
+        <div class="reserve-card reveal">
+          <form id="reserveForm" class="reserve-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="resGuests">Party Size</label>
+                <select id="resGuests" name="guests">
+                  <option value="1">1 Guest</option>
+                  <option value="2" selected>2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="7">7 Guests</option>
+                  <option value="8">8 Guests</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="resDate">Date</label>
+                <input type="date" id="resDate" name="date" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Seating Area</label>
+              <div class="seating-options" id="seatingOptions">
+                <button type="button" class="seat-chip is-active" data-seat="Main Dining Room">Main Dining</button>
+                <button type="button" class="seat-chip" data-seat="Garden Courtyard">Courtyard</button>
+                <button type="button" class="seat-chip" data-seat="Espresso Bar">Espresso Bar</button>
+                <button type="button" class="seat-chip" data-seat="Chef's Counter">Chef’s Counter</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="field__label-row">
+                <label>Preferred Time</label>
+                <div class="period-switch" id="periodSwitch">
+                  <button type="button" class="period-btn is-active" data-period="morning">Morning</button>
+                  <button type="button" class="period-btn" data-period="lunch">Lunch</button>
+                  <button type="button" class="period-btn" data-period="dinner">Dinner</button>
+                </div>
+              </div>
+              <div class="time-slots" id="timeSlots">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="resName">Full Name</label>
+                <input type="text" id="resName" name="name" placeholder="Maya Lin" required />
+              </div>
+              <div class="field">
+                <label for="resEmail">Email Address</label>
+                <input type="email" id="resEmail" name="email" placeholder="maya@example.com" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="resNotes">Occasion or Dietary Notes <span class="opt">(optional)</span></label>
+              <input
+                type="text"
+                id="resNotes"
+                name="notes"
+                placeholder="Birthday table, window seat, nut allergy…"
+              />
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Confirm Reservation</button>
+            <p class="form-hint">Instant demo confirmation · No credit card required.</p>
+          </form>
+
+          <!-- Confirmation State -->
+          <div class="reserve-confirm" id="reserveConfirm" hidden>
+            <div class="confirm-check" aria-hidden="true">✓</div>
+            <p class="eyebrow">Table Reserved</p>
+            <h3 id="confirmHeading">We’ll see you soon.</h3>
+            <p class="confirm-code">Confirmation <strong id="confirmCode">AF-0000</strong></p>
+            <div class="confirm-details" id="confirmDetails"></div>
+            <div class="confirm-actions">
+              <button type="button" class="btn btn--primary" id="downloadIcsBtn">Add to Calendar (.ics)</button>
+              <button type="button" class="btn btn--outline" id="newBookingBtn">Make Another Booking</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Voices / Press & Guest Reviews -->
+    <section class="section voices">
+      <div class="container">
+        <div class="press-strip reveal" aria-label="Press mentions">
+          <div class="press-item">
+            <span class="press-logo">KINFOLK</span>
+            <p>“A lesson in warm restraint—every ceramic cup feels intentional.”</p>
+          </div>
+          <div class="press-item">
+            <span class="press-logo">EATER</span>
+            <p>“The wood-fired fig tartine alone is worth crossing the river for.”</p>
+          </div>
+          <div class="press-item">
+            <span class="press-logo">BON APPÉTIT</span>
+            <p>“Effortlessly transitions from best morning oat latte to date-night wine bar.”</p>
+          </div>
+        </div>
+
+        <div class="review-carousel reveal">
+          <div class="review-stage" id="reviewStage" aria-live="polite">
+            <p class="review-stars" id="reviewStars">★★★★★</p>
+            <blockquote class="review-quote" id="reviewQuote"></blockquote>
+            <p class="review-author" id="reviewAuthor"></p>
+          </div>
+          <div class="review-controls">
+            <button type="button" class="circle-btn" id="prevReview" aria-label="Previous review">←</button>
+            <div class="review-dots" id="reviewDots"></div>
+            <button type="button" class="circle-btn" id="nextReview" aria-label="Next review">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer / Visit & Hours -->
+  <footer class="site-footer" id="visit">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand-mark__word brand-mark__word--lg">Alder <span class="amp">&amp;</span> Fig</span>
+          <p class="footer-tagline">
+            Specialty roastery, wood-fired bakery &amp; seasonal all-day kitchen in Southeast Portland.
+          </p>
+
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <label for="newsletterEmail" class="newsletter-label">Seasonal Menu Letters</label>
+            <div class="newsletter-row">
+              <input
+                type="email"
+                id="newsletterEmail"
+                placeholder="you@example.com"
+                required
+                aria-label="Email address for newsletter"
+              />
+              <button type="submit" class="btn btn--light btn--sm">Join</button>
+            </div>
+            <p class="newsletter-msg" id="newsletterMsg" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <ul class="hours-list">
+            <li><span>Mon – Thu</span><span>7:00 AM – 9:30 PM</span></li>
+            <li><span>Friday</span><span>7:00 AM – 10:30 PM</span></li>
+            <li><span>Saturday</span><span>8:00 AM – 10:30 PM</span></li>
+            <li><span>Sunday</span><span>8:00 AM – 9:00 PM</span></li>
+          </ul>
+          <p class="hours-note">Breakfast until 11:30 AM · Dinner from 5:00 PM</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#menu">Seasonal Menu</a></li>
+            <li><a href="#rituals">House Rituals</a></li>
+            <li><a href="#events">Workshops &amp; Events</a></li>
+            <li><a href="#reserve">Table Reservations</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-map-col">
+          <h4>Find Us</h4>
+          <div class="stylized-map" role="img" aria-label="Stylized map of 418 Hawthorne Ave, Portland">
+            <div class="map-grid"></div>
+            <div class="map-road map-road--h1"></div>
+            <div class="map-road map-road--h2"></div>
+            <div class="map-road map-road--v1"></div>
+            <div class="map-road map-road--v2"></div>
+            <span class="map-label map-label--street">SE Hawthorne Blvd</span>
+            <span class="map-label map-label--cross">SE 4th Ave</span>
+            <div class="map-pin">
+              <span class="map-pin__dot"></span>
+              <span class="map-pin__tag">Alder &amp; Fig</span>
+            </div>
+          </div>
+          <p class="footer-address">418 Hawthorne Ave, Portland, OR 97214</p>
+          <div class="footer-contact-actions">
+            <button type="button" class="text-btn" id="copyAddressBtn">Copy address</button>
+            <span>·</span>
+            <a href="tel:+15035550194" class="text-btn">(503) 555-0194</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Alder &amp; Fig Hospitality. Crafted as an interactive concept demo.</p>
+        <div class="social-links">
+          <a href="#visit" aria-label="Instagram">Instagram</a>
+          <a href="#visit" aria-label="Spotify">Vinyl Playlist</a>
+          <a href="#visit" aria-label="Careers">Careers</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-out Order Bag Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Pickup order bag" aria-hidden="true">
+    <div class="cart-drawer__head">
+      <div>
+        <h3>Your Pickup Bag</h3>
+        <p id="cartSubMeta">Ready in ~15–20 mins at the counter</p>
+      </div>
+      <button type="button" class="close-btn" id="closeCartBtn" aria-label="Close bag">×</button>
+    </div>
+
+    <div class="cart-drawer__body" id="cartBody">
+      <!-- Items populated by JS -->
+    </div>
+
+    <div class="cart-drawer__foot" id="cartFooter">
+      <div class="promo-row">
+        <input type="text" id="promoInput" placeholder="Promo code (try MORNING10)" aria-label="Promo code" />
+        <button type="button" class="btn btn--outline btn--sm" id="applyPromoBtn">Apply</button>
+      </div>
+      <p class="promo-msg" id="promoMsg"></p>
+
+      <div class="pickup-time-row">
+        <label for="pickupWindow">Pickup window</label>
+        <select id="pickupWindow">
+          <option value="ASAP (15–20 min)">ASAP (15–20 min)</option>
+          <option value="In 30 minutes">In 30 minutes</option>
+          <option value="In 45 minutes">In 45 minutes</option>
+          <option value="In 1 hour">In 1 hour</option>
+        </select>
+      </div>
+
+      <div class="cart-totals">
+        <div class="total-line"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+        <div class="total-line" id="discountRow" hidden><span>Discount (MORNING10)</span><span id="cartDiscount">-$0.00</span></div>
+        <div class="total-line"><span>Service &amp; Tax (8%)</span><span id="cartTax">$0.00</span></div>
+        <div class="total-line total-line--grand"><span>Total</span><span id="cartTotal">$0.00</span></div>
+      </div>
+
+      <button type="button" class="btn btn--primary btn--full" id="checkoutBtn">Place Pickup Order</button>
+    </div>
+
+    <!-- Order Complete View -->
+    <div class="cart-success" id="cartSuccess" hidden>
+      <div class="confirm-check" aria-hidden="true">✓</div>
+      <p class="eyebrow">Order Received</p>
+      <h3>Brewing &amp; plating shortly.</h3>
+      <p class="confirm-code">Order <strong id="orderNumber">#AF-1024</strong></p>
+      <p class="cart-success__meta" id="orderSummaryText"></p>
+      <button type="button" class="btn btn--outline" id="closeSuccessBtn">Back to Menu</button>
+    </div>
+  </aside>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxBackdrop" aria-hidden="true">
+    <div class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+      <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Close gallery">×</button>
+      <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous image">‹</button>
+      <figure class="lightbox__figure">
+        <img id="lightboxImg" src="" alt="" />
+        <figcaption id="lightboxCaption"></figcaption>
+      </figure>
+      <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next image">›</button>
+    </div>
+  </div>
+
+  <!-- Event RSVP Modal -->
+  <div class="modal-backdrop" id="rsvpBackdrop" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="rsvpModalTitle">
+      <button type="button" class="close-btn modal-card__close" id="rsvpClose" aria-label="Close modal">×</button>
+      <p class="eyebrow" id="rsvpEventDate"></p>
+      <h3 id="rsvpModalTitle" class="modal-title">Event RSVP</h3>
+      <p id="rsvpEventDesc" class="body-copy"></p>
+
+      <form id="rsvpForm" class="reserve-form">
+        <div class="field">
+          <label for="rsvpName">Your Name</label>
+          <input type="text" id="rsvpName" required placeholder="Alex Morgan" />
+        </div>
+        <div class="field">
+          <label for="rsvpEmail">Email Address</label>
+          <input type="email" id="rsvpEmail" required placeholder="alex@example.com" />
+        </div>
+        <div class="field">
+          <label for="rsvpSeats">Seats Requested</label>
+          <select id="rsvpSeats">
+            <option value="1">1 seat</option>
+            <option value="2" selected>2 seats</option>
+            <option value="3">3 seats</option>
+            <option value="4">4 seats</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Reserve Spot</button>
+      </form>
+
+      <div id="rsvpDone" class="rsvp-done" hidden>
+        <div class="confirm-check" aria-hidden="true">✓</div>
+        <h4>You’re on the guest list!</h4>
+        <p id="rsvpDoneText"></p>
+        <button type="button" class="btn btn--outline" id="rsvpDoneBtn">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
